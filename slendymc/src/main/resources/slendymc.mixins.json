@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "com.cart3r.slendymc.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["BackgroundRendererMixin", "WorldRendererMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
