@@ -1,5 +1,12 @@
-name: Build mod
-
+      - name: Build
+        working-directory: ${{ steps.find.outputs.dir }}
+        run: |
+          for i in 1 2 3; do
+            gradle build --no-daemon && exit 0
+            echo "Attempt $i failed, retrying in 45s"
+            sleep 45
+          done
+          exit 1
 on:
   push:
     branches: [ main, master ]
